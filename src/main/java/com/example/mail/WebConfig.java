@@ -17,7 +17,7 @@ public class WebConfig {
                 registry.addMapping("/**")
                         .allowedOriginPatterns("http://localhost:4200", "https://copetech.netlify.app/")
                         .allowedMethods("GET","POST","PUT","DELETE");
-                    
+
             }
         };
     }
